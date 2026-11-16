@@ -1,48 +1,21 @@
 [
   {
-    "prefectureCode": "02",
-    "prefectureName": "青森県",
-    "date": "2026-11-08",
-    "eventName": "第1回 将棋andオセロ大会（どなたでも・事前電話申込）",
-    "venueName": "やきとり居酒屋冬（弘前市）",
-    "sourceUrl": "https://ibentomitsuketa.com/syougi-osero-20261108/",
-    "retrievedDate": "2026-10-25"
-  },
-  {
-    "prefectureCode": "05",
-    "prefectureName": "秋田県",
-    "date": "2026-11-07",
-    "eventName": "朝日が丘児童センター「ジャンボオセロ大会！」（要申込）",
-    "venueName": "朝日が丘児童センター",
-    "sourceUrl": "https://www.haguhagu-yokote.jp/event/131702",
-    "retrievedDate": "2026-10-25"
-  },
-  {
-    "prefectureCode": "08",
-    "prefectureName": "茨城県",
-    "date": "2026-11-13",
-    "eventName": "吾妻東児童館「スポーツリバーシで対戦！」（小学生対象）",
-    "venueName": "つくば市吾妻東児童館 図工室",
-    "sourceUrl": "https://www.city.tsukuba.lg.jp/soshikikarasagasu/azumaazumajidokan/gyomuannai/1/29902.html",
-    "retrievedDate": "2026-10-25"
-  },
-  {
     "prefectureCode": "08",
     "prefectureName": "茨城県",
     "date": "2026-11-21",
     "eventName": "水戸市オセロデー2026",
-    "venueName": "イオンモール水戸内原 1F メインコート",
+    "venueName": "イオンモール水戸内原 1階 メインホール",
     "sourceUrl": "https://www.city.mito.lg.jp/site/othello/121620.html",
-    "retrievedDate": "2026-10-18"
+    "retrievedDate": "2026-11-16"
   },
   {
     "prefectureCode": "08",
     "prefectureName": "茨城県",
     "date": "2026-11-29",
-    "eventName": "あおぞらオセロ（大盤オセロ・対局ブース・謎解き）",
+    "eventName": "水戸まちなか謎解き広場（大盤オセロ・対局ブース・謎解き）",
     "venueName": "水戸市中心市街地（南町周辺）",
     "sourceUrl": "https://www.mitomachinaka.com/mito-living2026",
-    "retrievedDate": "2026-10-18"
+    "retrievedDate": "2026-11-16"
   },
   {
     "prefectureCode": "08",
@@ -50,80 +23,44 @@
     "date": "2026-11-29",
     "eventName": "水戸まちなか謎巡り「君色オセロ」（4/29〜11/29開催）",
     "venueName": "水戸市中心市街地",
-    "sourceUrl": "https://www.mikami-web.co.jp/information/3410.html",
-    "retrievedDate": "2026-10-18"
+    "sourceUrl": "https://mitoescape.base.shop/items/138392186",
+    "retrievedDate": "2026-11-16"
   },
   {
-    "prefectureCode": "12",
-    "prefectureName": "千葉県",
-    "date": "2026-11-08",
-    "eventName": "第19回わんぱくこども祭り（オセロひっくり返し競争）",
-    "venueName": "千葉県立手賀の丘青少年自然の家",
-    "sourceUrl": "https://www.kashiwa-soudanin.org/info/2026/09/12/%E2%98%86%E7%AC%AC%EF%BC%91%EF%BC%99%E5%9B%9E%E3%82%8F%E3%82%93%E3%81%B1%E3%81%8F%E3%81%93%E3%81%A9%E3%82%82%E7%A5%AD%E3%82%8A%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85%E2%98%86",
-    "retrievedDate": "2026-10-18"
+    "prefectureCode": "08",
+    "prefectureName": "茨城県",
+    "date": "2026-12-06",
+    "eventName": "オセロでふれあい交流大会（赤塚地区在住・在勤者等／11/27申込締切）",
+    "venueName": "赤塚市民センターホール",
+    "sourceUrl": "https://www.city.mito.lg.jp/site/akatsuka/",
+    "retrievedDate": "2026-11-16"
   },
   {
-    "prefectureCode": "13",
-    "prefectureName": "東京都",
-    "date": "2026-11-04",
-    "eventName": "等々力児童館 こども企画「オセロ大会」",
-    "venueName": "世田谷区立等々力児童館",
-    "sourceUrl": "https://www.city.setagaya.lg.jp/cgi-bin/event_cal_multi/calendar.cgi?month=11&type=2&year=2026",
-    "retrievedDate": "2026-10-25"
+    "prefectureCode": "08",
+    "prefectureName": "茨城県",
+    "date": "2027-01-03",
+    "eventName": "第37回小・中学生オセロ達人戦（小中学生対象／12/9申込締切）",
+    "venueName": "水戸京成百貨店 7階催事場",
+    "sourceUrl": "https://www.mitokeisei.co.jp/event/26449/",
+    "retrievedDate": "2026-11-16"
   },
   {
-    "prefectureCode": "13",
-    "prefectureName": "東京都",
-    "date": "2026-11-08",
-    "eventName": "親子で遊ぼ ボードゲーム（オセロなど）",
-    "venueName": "府中市市民活動センター プラッツ 6階",
-    "sourceUrl": "https://fuchu-planet.jp/organizations/296/activities/2002",
-    "retrievedDate": "2026-10-18"
+    "prefectureCode": "18",
+    "prefectureName": "福井県",
+    "date": "2027-01-24",
+    "eventName": "あわら市子ども会 オセロ大会（市内小学生対象／1/5申込締切）",
+    "venueName": "あわら市中央公民館",
+    "sourceUrl": "https://www.city.awara.lg.jp/mokuteki/education/education0501/p010867.html",
+    "retrievedDate": "2026-11-16"
   },
   {
-    "prefectureCode": "13",
-    "prefectureName": "東京都",
-    "date": "2026-11-14",
-    "eventName": "東伊興住区センター児童館 オセロ大会（小学生対象）",
-    "venueName": "東伊興住区センター 児童館",
-    "sourceUrl": "https://www.city.adachi.tokyo.jp/documents/16951/10-j-higasiikou.pdf",
-    "retrievedDate": "2026-10-21"
-  },
-  {
-    "prefectureCode": "15",
-    "prefectureName": "新潟県",
-    "date": "2026-10-31",
-    "eventName": "長岡高専 学園祭（リバーシ等のプログラミング作品体験）",
-    "venueName": "長岡工業高等専門学校",
-    "sourceUrl": "https://www.nagaoka-ct.ac.jp/ec/2026/news2026_03.shtml",
-    "retrievedDate": "2026-10-08"
-  },
-  {
-    "prefectureCode": "15",
-    "prefectureName": "新潟県",
-    "date": "2026-11-01",
-    "eventName": "長岡高専 学園祭（リバーシ等のプログラミング作品体験）",
-    "venueName": "長岡工業高等専門学校",
-    "sourceUrl": "https://www.nagaoka-ct.ac.jp/ec/2026/news2026_03.shtml",
-    "retrievedDate": "2026-10-08"
-  },
-  {
-    "prefectureCode": "15",
-    "prefectureName": "新潟県",
-    "date": "2026-11-14",
-    "eventName": "キッズ倶楽部「レクリエーションバイキング」（赤白青黄オセロ）",
-    "venueName": "西川多目的ホール（西川図書館内）",
-    "sourceUrl": "https://www.city.niigata.lg.jp/nishikan/kohoshi/kouhou/r08/nishikan_1018/nishikan_469_3.html",
-    "retrievedDate": "2026-10-25"
-  },
-  {
-    "prefectureCode": "17",
-    "prefectureName": "石川県",
-    "date": "2026-11-12",
-    "eventName": "蝶屋児童館「一緒にあそぼう」（将棋・オセロ交流）",
-    "venueName": "白山市蝶屋児童館",
-    "sourceUrl": "https://www.city.hakusan.lg.jp/kosodate/1012911/1001910/1012034/1019635.html",
-    "retrievedDate": "2026-10-25"
+    "prefectureCode": "24",
+    "prefectureName": "三重県",
+    "date": "2026-12-12",
+    "eventName": "鈴鹿市子ども会連合会 第11回オセロ大会（小学生と家族／申込11/17〜11/30）",
+    "venueName": "イスのサンケイホール鈴鹿 展示室",
+    "sourceUrl": "https://www.city.suzuka.lg.jp/_res/projects/default_project/_page_/001/018/224/20261106.pdf",
+    "retrievedDate": "2026-11-16"
   },
   {
     "prefectureCode": "26",
@@ -131,70 +68,25 @@
     "date": "2026-11-21",
     "eventName": "南図書館「大人も子どももよっといで！ボードゲーム大会」（オセロあり）",
     "venueName": "京都市南図書館 幼児コーナー",
-    "sourceUrl": "https://www2.kyotocitylib.jp/%E5%8D%97%E5%9B%B3%E6%9B%B8%E9%A4%A8",
-    "retrievedDate": "2026-10-21"
+    "sourceUrl": "https://www2.kyotocitylib.jp/calendars/calendar_plans/view/d554a6c6708b5bcf8ebcbac9308c0297",
+    "retrievedDate": "2026-11-16"
   },
   {
     "prefectureCode": "27",
     "prefectureName": "大阪府",
-    "date": "2026-11-03",
-    "eventName": "第96回 松通公園あそびの広場（オセロ・将棋など）",
-    "venueName": "松通公園（大阪市西成区）",
-    "sourceUrl": "https://kaekko.exblog.jp/36696158/",
-    "retrievedDate": "2026-10-25"
-  },
-  {
-    "prefectureCode": "27",
-    "prefectureName": "大阪府",
-    "date": "2026-11-06",
-    "eventName": "ゆうゆう茶論（囲碁・オセロなど）",
-    "venueName": "ゆうゆうプラザ（日下市民プラザ）",
-    "sourceUrl": "https://www.city.higashiosaka.lg.jp/0000045383.html",
-    "retrievedDate": "2026-10-25"
-  },
-  {
-    "prefectureCode": "27",
-    "prefectureName": "大阪府",
-    "date": "2026-11-07",
-    "eventName": "平野区子ども・子育てプラザ オセロ大会（小学生対象）",
-    "venueName": "大阪市平野区 子ども・子育てプラザ",
-    "sourceUrl": "https://osaka-kosodate-plaza.jp/hirano/event/2026/09/004631/",
-    "retrievedDate": "2026-10-21"
-  },
-  {
-    "prefectureCode": "28",
-    "prefectureName": "兵庫県",
-    "date": "2026-11-03",
-    "eventName": "五色中央公民館まつり「こども文化祭」（将棋・オセロあそび）",
-    "venueName": "五色中央公民館",
-    "sourceUrl": "https://www.city.sumoto.lg.jp/site/kohosumoto/38824.html",
-    "retrievedDate": "2026-10-25"
+    "date": "2026-11-21",
+    "eventName": "市民開放日 オセロ（堺市民対象・小学生以下は保護者同伴）",
+    "venueName": "堺老人福祉センター",
+    "sourceUrl": "https://www.city.sakai.lg.jp/sakai/kusei_kukoho/kohoshi/2026koho.files/sakaiku11gatsugou.pdf",
+    "retrievedDate": "2026-11-16"
   },
   {
     "prefectureCode": "33",
     "prefectureName": "岡山県",
     "date": "2026-11-22",
-    "eventName": "THROW THE SPARK 2026 岡山決勝（リバーシ大会）",
-    "venueName": "能楽堂ホール",
+    "eventName": "THROW THE SPARK 2026 岡山大会（リバーシ大会・要エントリー）",
+    "venueName": "能楽堂ホール tenjin9（岡山市）",
     "sourceUrl": "https://throwthesaprk26.com/",
-    "retrievedDate": "2026-10-18"
-  },
-  {
-    "prefectureCode": "40",
-    "prefectureName": "福岡県",
-    "date": "2026-11-22",
-    "eventName": "食レク健康教室（人間オセロ）",
-    "venueName": "メイトム宗像",
-    "sourceUrl": "https://www.city.munakata.lg.jp/kiji00310262/index.html",
-    "retrievedDate": "2026-10-18"
-  },
-  {
-    "prefectureCode": "43",
-    "prefectureName": "熊本県",
-    "date": "2026-12-13",
-    "eventName": "第15回火の国杯争奪九州障がい者オセロ大会（九州在住・障がいのある方の団体戦）",
-    "venueName": "熊本県社会福祉事業団 2階会議室（熊本市）",
-    "sourceUrl": "https://www.city.tamana.lg.jp/q/aview/315/37232.html",
-    "retrievedDate": "2026-10-25"
+    "retrievedDate": "2026-11-16"
   }
 ]
