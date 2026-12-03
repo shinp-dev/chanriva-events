@@ -1,48 +1,39 @@
 [
   {
-    "prefectureCode": "08",
-    "prefectureName": "茨城県",
-    "date": "2026-11-21",
-    "eventName": "水戸市オセロデー2026",
-    "venueName": "イオンモール水戸内原 1階 メインホール",
-    "sourceUrl": "https://www.city.mito.lg.jp/site/othello/121620.html",
-    "retrievedDate": "2026-11-16"
+    "prefectureCode": "04",
+    "prefectureName": "宮城県",
+    "date": "2026-12-07",
+    "eventName": "上野山児童館 オセロデー（小学生・自由参加）",
+    "venueName": "仙台市 上野山児童館 遊戯室",
+    "sourceUrl": "https://www.hm-sendai.jp/jidoukan/shisetsu/view.php?article=k202612323",
+    "retrievedDate": "2026-12-04"
   },
   {
-    "prefectureCode": "08",
-    "prefectureName": "茨城県",
-    "date": "2026-11-29",
-    "eventName": "水戸まちなか謎解き広場（大盤オセロ・対局ブース・謎解き）",
-    "venueName": "水戸市中心市街地（南町周辺）",
-    "sourceUrl": "https://www.mitomachinaka.com/mito-living2026",
-    "retrievedDate": "2026-11-16"
-  },
-  {
-    "prefectureCode": "08",
-    "prefectureName": "茨城県",
-    "date": "2026-11-29",
-    "eventName": "水戸まちなか謎巡り「君色オセロ」（4/29〜11/29開催）",
-    "venueName": "水戸市中心市街地",
-    "sourceUrl": "https://mitoescape.base.shop/items/138392186",
-    "retrievedDate": "2026-11-16"
-  },
-  {
-    "prefectureCode": "08",
-    "prefectureName": "茨城県",
-    "date": "2026-12-06",
-    "eventName": "オセロでふれあい交流大会（赤塚地区在住・在勤者等／11/27申込締切）",
-    "venueName": "赤塚市民センターホール",
-    "sourceUrl": "https://www.city.mito.lg.jp/site/akatsuka/",
-    "retrievedDate": "2026-11-16"
+    "prefectureCode": "04",
+    "prefectureName": "宮城県",
+    "date": "2026-12-25",
+    "eventName": "上野山児童館 オセロ王決定戦（小学生・自由参加）",
+    "venueName": "仙台市 上野山児童館 遊戯室",
+    "sourceUrl": "https://www.hm-sendai.jp/jidoukan/shisetsu/view.php?article=k202612324",
+    "retrievedDate": "2026-12-04"
   },
   {
     "prefectureCode": "08",
     "prefectureName": "茨城県",
     "date": "2027-01-03",
-    "eventName": "第37回小・中学生オセロ達人戦（小中学生対象／12/9申込締切）",
+    "eventName": "第37回小・中学生オセロ達人戦（小中学生対象／12/9 18:00申込締切）",
     "venueName": "水戸京成百貨店 7階催事場",
     "sourceUrl": "https://www.mitokeisei.co.jp/event/26449/",
-    "retrievedDate": "2026-11-16"
+    "retrievedDate": "2026-12-04"
+  },
+  {
+    "prefectureCode": "14",
+    "prefectureName": "神奈川県",
+    "date": "2027-01-30",
+    "eventName": "第9回 目指せ！都筑の小学生オセロチャンピオン！ 北山田小予選（都筑区在住・在学の小学生／12/12受付開始・先着）",
+    "venueName": "北山田小学校コミュニティハウス",
+    "sourceUrl": "https://www.tsuzuki-koryu.org/kitayamatasyo/info/%E3%80%90%E5%B0%8F%E5%AD%A6%E7%94%9F%E3%80%91%E7%AC%AC%EF%BC%99%E5%9B%9E-%E7%9B%AE%E6%8C%87%E3%81%9B%EF%BC%81%E9%83%BD%E7%AD%91%E3%81%AE%E5%B0%8F%E5%AD%A6/",
+    "retrievedDate": "2026-12-04"
   },
   {
     "prefectureCode": "18",
@@ -51,42 +42,6 @@
     "eventName": "あわら市子ども会 オセロ大会（市内小学生対象／1/5申込締切）",
     "venueName": "あわら市中央公民館",
     "sourceUrl": "https://www.city.awara.lg.jp/mokuteki/education/education0501/p010867.html",
-    "retrievedDate": "2026-11-16"
-  },
-  {
-    "prefectureCode": "24",
-    "prefectureName": "三重県",
-    "date": "2026-12-12",
-    "eventName": "鈴鹿市子ども会連合会 第11回オセロ大会（小学生と家族／申込11/17〜11/30）",
-    "venueName": "イスのサンケイホール鈴鹿 展示室",
-    "sourceUrl": "https://www.city.suzuka.lg.jp/_res/projects/default_project/_page_/001/018/224/20261106.pdf",
-    "retrievedDate": "2026-11-16"
-  },
-  {
-    "prefectureCode": "26",
-    "prefectureName": "京都府",
-    "date": "2026-11-21",
-    "eventName": "南図書館「大人も子どももよっといで！ボードゲーム大会」（オセロあり）",
-    "venueName": "京都市南図書館 幼児コーナー",
-    "sourceUrl": "https://www2.kyotocitylib.jp/calendars/calendar_plans/view/d554a6c6708b5bcf8ebcbac9308c0297",
-    "retrievedDate": "2026-11-16"
-  },
-  {
-    "prefectureCode": "27",
-    "prefectureName": "大阪府",
-    "date": "2026-11-21",
-    "eventName": "市民開放日 オセロ（堺市民対象・小学生以下は保護者同伴）",
-    "venueName": "堺老人福祉センター",
-    "sourceUrl": "https://www.city.sakai.lg.jp/sakai/kusei_kukoho/kohoshi/2026koho.files/sakaiku11gatsugou.pdf",
-    "retrievedDate": "2026-11-16"
-  },
-  {
-    "prefectureCode": "33",
-    "prefectureName": "岡山県",
-    "date": "2026-11-22",
-    "eventName": "THROW THE SPARK 2026 岡山大会（リバーシ大会・要エントリー）",
-    "venueName": "能楽堂ホール tenjin9（岡山市）",
-    "sourceUrl": "https://throwthesaprk26.com/",
-    "retrievedDate": "2026-11-16"
+    "retrievedDate": "2026-12-04"
   }
 ]
