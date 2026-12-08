@@ -2,20 +2,11 @@
   {
     "prefectureCode": "04",
     "prefectureName": "宮城県",
-    "date": "2026-12-07",
-    "eventName": "上野山児童館 オセロデー（小学生・自由参加）",
-    "venueName": "仙台市 上野山児童館 遊戯室",
-    "sourceUrl": "https://www.hm-sendai.jp/jidoukan/shisetsu/view.php?article=k202612323",
-    "retrievedDate": "2026-12-04"
-  },
-  {
-    "prefectureCode": "04",
-    "prefectureName": "宮城県",
     "date": "2026-12-25",
     "eventName": "上野山児童館 オセロ王決定戦（小学生・自由参加）",
     "venueName": "仙台市 上野山児童館 遊戯室",
     "sourceUrl": "https://www.hm-sendai.jp/jidoukan/shisetsu/view.php?article=k202612324",
-    "retrievedDate": "2026-12-04"
+    "retrievedDate": "2026-12-08"
   },
   {
     "prefectureCode": "08",
@@ -24,7 +15,25 @@
     "eventName": "第37回小・中学生オセロ達人戦（小中学生対象／12/9 18:00申込締切）",
     "venueName": "水戸京成百貨店 7階催事場",
     "sourceUrl": "https://www.mitokeisei.co.jp/event/26449/",
-    "retrievedDate": "2026-12-04"
+    "retrievedDate": "2026-12-08"
+  },
+  {
+    "prefectureCode": "14",
+    "prefectureName": "神奈川県",
+    "date": "2026-12-13",
+    "eventName": "上星川 年末お楽しみ会＆オセロ大会（どなたでも／無料／12/11申込締切）",
+    "venueName": "上星川町内会館",
+    "sourceUrl": "https://yokomusubi.city.yokohama.lg.jp/events/detail/c7fae8fe-4faa-4107-8768-b85580a8b693/",
+    "retrievedDate": "2026-12-08"
+  },
+  {
+    "prefectureCode": "14",
+    "prefectureName": "神奈川県",
+    "date": "2027-01-17",
+    "eventName": "第9回 目指せ！都筑の小学生オセロチャンピオン！ 勝田小予選（都筑区在住の小学生／12/12受付開始）",
+    "venueName": "勝田小学校コミュニティハウス",
+    "sourceUrl": "https://www.tsuzuki-koryu.org/kachida/category/event/",
+    "retrievedDate": "2026-12-08"
   },
   {
     "prefectureCode": "14",
@@ -33,7 +42,7 @@
     "eventName": "第9回 目指せ！都筑の小学生オセロチャンピオン！ 北山田小予選（都筑区在住・在学の小学生／12/12受付開始・先着）",
     "venueName": "北山田小学校コミュニティハウス",
     "sourceUrl": "https://www.tsuzuki-koryu.org/kitayamatasyo/info/%E3%80%90%E5%B0%8F%E5%AD%A6%E7%94%9F%E3%80%91%E7%AC%AC%EF%BC%99%E5%9B%9E-%E7%9B%AE%E6%8C%87%E3%81%9B%EF%BC%81%E9%83%BD%E7%AD%91%E3%81%AE%E5%B0%8F%E5%AD%A6/",
-    "retrievedDate": "2026-12-04"
+    "retrievedDate": "2026-12-08"
   },
   {
     "prefectureCode": "18",
@@ -42,6 +51,15 @@
     "eventName": "あわら市子ども会 オセロ大会（市内小学生対象／1/5申込締切）",
     "venueName": "あわら市中央公民館",
     "sourceUrl": "https://www.city.awara.lg.jp/mokuteki/education/education0501/p010867.html",
-    "retrievedDate": "2026-12-04"
+    "retrievedDate": "2026-12-08"
+  },
+  {
+    "prefectureCode": "27",
+    "prefectureName": "大阪府",
+    "date": "2027-01-05",
+    "eventName": "桂青少年会館 オセロをしよう（小中学生／無料／12/14まで受付・空きがあれば以降も可）",
+    "venueName": "八尾市 桂青少年会館",
+    "sourceUrl": "https://atsumare-yaokko.jp/news/32814/",
+    "retrievedDate": "2026-12-08"
   }
 ]
