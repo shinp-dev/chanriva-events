@@ -1,30 +1,21 @@
 [
   {
-    "prefectureCode": "04",
-    "prefectureName": "宮城県",
-    "date": "2026-12-25",
-    "eventName": "上野山児童館 オセロ王決定戦（小学生・自由参加）",
-    "venueName": "仙台市 上野山児童館 遊戯室",
-    "sourceUrl": "https://www.hm-sendai.jp/jidoukan/shisetsu/view.php?article=k202612324",
-    "retrievedDate": "2026-12-24"
-  },
-  {
     "prefectureCode": "11",
     "prefectureName": "埼玉県",
     "date": "2027-01-16",
     "eventName": "としょかんでボードゲームをしよう！（オセロあり／小学生くらいから大人・無料・申込不要）",
     "venueName": "富士見市立中央図書館 2階集会室",
     "sourceUrl": "https://www.lib.fujimi.saitama.jp/other/?id=1655",
-    "retrievedDate": "2026-12-24"
+    "retrievedDate": "2026-12-31"
   },
   {
     "prefectureCode": "14",
     "prefectureName": "神奈川県",
     "date": "2027-01-17",
-    "eventName": "第9回 目指せ！都筑の小学生オセロチャンピオン！ 勝田小予選（都筑区在住の小学生／12/12受付開始）",
+    "eventName": "第9回 目指せ！都筑の小学生オセロチャンピオン！ 勝田小予選（都筑区在住・在学小学生／300円／12/12受付開始・1人1会場）",
     "venueName": "勝田小学校コミュニティハウス",
-    "sourceUrl": "https://www.tsuzuki-koryu.org/kachida/category/event/",
-    "retrievedDate": "2026-12-24"
+    "sourceUrl": "https://www.city.yokohama.lg.jp/tsuzuki/kusei/koho/koho_tsuzuki/R8tzkoho.files/202612web.pdf#page=4",
+    "retrievedDate": "2026-12-31"
   },
   {
     "prefectureCode": "14",
@@ -33,7 +24,7 @@
     "eventName": "第9回 目指せ！都筑の小学生オセロチャンピオン！ 中川中学校予選（都筑区在住・在学小学生／300円／12/12受付開始・1人1会場）",
     "venueName": "中川中学校コミュニティハウス",
     "sourceUrl": "https://www.city.yokohama.lg.jp/tsuzuki/kusei/koho/koho_tsuzuki/R8tzkoho.files/202612web.pdf#page=4",
-    "retrievedDate": "2026-12-24"
+    "retrievedDate": "2026-12-31"
   },
   {
     "prefectureCode": "14",
@@ -42,7 +33,7 @@
     "eventName": "第9回 目指せ！都筑の小学生オセロチャンピオン！ 東山田中学校予選（都筑区在住・在学小学生／300円／12/12受付開始・1人1会場）",
     "venueName": "東山田中学校コミュニティハウス",
     "sourceUrl": "https://www.city.yokohama.lg.jp/tsuzuki/kusei/koho/koho_tsuzuki/R8tzkoho.files/202612web.pdf#page=4",
-    "retrievedDate": "2026-12-24"
+    "retrievedDate": "2026-12-31"
   },
   {
     "prefectureCode": "14",
@@ -51,7 +42,7 @@
     "eventName": "第9回 目指せ！都筑の小学生オセロチャンピオン！ つづきの丘小学校予選（都筑区在住・在学小学生／300円／12/12受付開始・1人1会場）",
     "venueName": "つづきの丘小学校コミュニティハウス",
     "sourceUrl": "https://www.city.yokohama.lg.jp/tsuzuki/kusei/koho/koho_tsuzuki/R8tzkoho.files/202612web.pdf#page=4",
-    "retrievedDate": "2026-12-24"
+    "retrievedDate": "2026-12-31"
   },
   {
     "prefectureCode": "14",
@@ -59,8 +50,8 @@
     "date": "2027-01-30",
     "eventName": "第9回 目指せ！都筑の小学生オセロチャンピオン！ 北山田小予選（都筑区在住・在学の小学生／12/12受付開始・先着）",
     "venueName": "北山田小学校コミュニティハウス",
-    "sourceUrl": "https://www.tsuzuki-koryu.org/kitayamatasyo/category/info/",
-    "retrievedDate": "2026-12-24"
+    "sourceUrl": "https://www.tsuzuki-koryu.org/kitayamatasyo/info/%E3%80%90%E5%B0%8F%E5%AD%A6%E7%94%9F%E3%80%91%E7%AC%AC%EF%BC%99%E5%9B%9E-%E7%9B%AE%E6%8C%87%E3%81%9B%EF%BC%81%E9%83%BD%E7%AD%91%E3%81%AE%E5%B0%8F%E5%AD%A6%E7%94%9F%E3%82%AA%E3%82%BB%E3%83%AD%E3%83%81/",
+    "retrievedDate": "2026-12-31"
   },
   {
     "prefectureCode": "14",
@@ -69,7 +60,7 @@
     "eventName": "第2回 保土ケ谷区オセロ大会（区内在住・在勤・在学／無料／1/17締切）",
     "venueName": "保土ケ谷公会堂",
     "sourceUrl": "https://www.city.yokohama.lg.jp/hodogaya/kusei/koho/koho_hodogaya/r8/2026.files/0149_20261125.pdf#page=4",
-    "retrievedDate": "2026-12-24"
+    "retrievedDate": "2026-12-31"
   },
   {
     "prefectureCode": "14",
@@ -78,7 +69,7 @@
     "eventName": "第9回 目指せ！都筑の小学生オセロチャンピオン！ 川和小学校予選（都筑区在住・在学小学生／300円／12/12受付開始・1人1会場）",
     "venueName": "川和小学校コミュニティハウス",
     "sourceUrl": "https://www.city.yokohama.lg.jp/tsuzuki/kusei/koho/koho_tsuzuki/R8tzkoho.files/202612web.pdf#page=4",
-    "retrievedDate": "2026-12-24"
+    "retrievedDate": "2026-12-31"
   },
   {
     "prefectureCode": "14",
@@ -87,7 +78,7 @@
     "eventName": "第9回 目指せ！都筑の小学生オセロチャンピオン！ 都田小学校予選（都筑区在住・在学小学生／300円／12/12受付開始・1人1会場）",
     "venueName": "都田小学校コミュニティハウス",
     "sourceUrl": "https://www.city.yokohama.lg.jp/tsuzuki/kusei/koho/koho_tsuzuki/R8tzkoho.files/202612web.pdf#page=4",
-    "retrievedDate": "2026-12-24"
+    "retrievedDate": "2026-12-31"
   },
   {
     "prefectureCode": "16",
@@ -96,7 +87,7 @@
     "eventName": "山室児童館 るんるんday ジャンボオセロ（小学生以上／料金・申込記載なし）",
     "venueName": "富山市 山室児童館",
     "sourceUrl": "https://ikusapotoyama.city.toyama.lg.jp/lgarticle/file?file=26091_%E5%B1%B1%E5%AE%A41%E6%9C%88.pdf#page=1",
-    "retrievedDate": "2026-12-24"
+    "retrievedDate": "2026-12-31"
   },
   {
     "prefectureCode": "16",
@@ -105,7 +96,7 @@
     "eventName": "大沢野児童館 オセロ大会（小学生以上／当日受付・料金記載なし）",
     "venueName": "富山市 大沢野児童館",
     "sourceUrl": "https://ikusapotoyama.city.toyama.lg.jp/lgarticle/file?file=26109_%E5%A4%A7%E6%B2%A2%E9%87%8E1%E6%9C%88.pdf#page=1",
-    "retrievedDate": "2026-12-24"
+    "retrievedDate": "2026-12-31"
   },
   {
     "prefectureCode": "18",
@@ -114,7 +105,7 @@
     "eventName": "あわら市子ども会 オセロ大会（市内小学生対象／1/5申込締切）",
     "venueName": "あわら市中央公民館",
     "sourceUrl": "https://www.city.awara.lg.jp/mokuteki/education/education0501/p010867.html",
-    "retrievedDate": "2026-12-24"
+    "retrievedDate": "2026-12-31"
   },
   {
     "prefectureCode": "20",
@@ -123,7 +114,25 @@
     "eventName": "第29回小学生オセロ大会（参加詳細未公表）",
     "venueName": "千曲市 屋代公民館",
     "sourceUrl": "https://www.city.chikuma.lg.jp/soshiki/shogaigakushu/1/2093.html",
-    "retrievedDate": "2026-12-24"
+    "retrievedDate": "2026-12-31"
+  },
+  {
+    "prefectureCode": "20",
+    "prefectureName": "長野県",
+    "date": "2027-02-11",
+    "eventName": "埴生公民館 室内ゲーム大会（オセロ・将棋・ブロックス／小学3～6年生・無料／1/22申込締切）",
+    "venueName": "千曲市 埴生公民館",
+    "sourceUrl": "https://www.city.chikuma.lg.jp/material/files/group/34/shitunai06-01.pdf",
+    "retrievedDate": "2026-12-31"
+  },
+  {
+    "prefectureCode": "23",
+    "prefectureName": "愛知県",
+    "date": "2027-01-24",
+    "eventName": "オセロ教室in碧南市（初心者教室・練習対局会／無料／1/15申込締切・各部先着30名）",
+    "venueName": "碧南市 東部市民プラザ（高齢者元気ッス館）ごらく室1",
+    "sourceUrl": "https://www.city.hekinan.lg.jp/soshiki/fukushi/kourei/1_1/1-5_1/24778.html",
+    "retrievedDate": "2026-12-31"
   },
   {
     "prefectureCode": "27",
@@ -132,25 +141,16 @@
     "eventName": "桂青少年会館 オセロをしよう（小中学生／無料／12/14まで受付・空きがあれば以降も可）",
     "venueName": "八尾市 桂青少年会館",
     "sourceUrl": "https://atsumare-yaokko.jp/news/32814/",
-    "retrievedDate": "2026-12-24"
+    "retrievedDate": "2026-12-31"
   },
   {
-    "prefectureCode": "39",
-    "prefectureName": "高知県",
-    "date": "2026-12-26",
-    "eventName": "冬休みゲームコーナー（オセロあり／どなたでも・無料・申込不要）",
-    "venueName": "香美市立図書館 本館かみーる つながるーむ",
-    "sourceUrl": "https://www.city.kami.lg.jp/soshiki/56/game.html",
-    "retrievedDate": "2026-12-24"
-  },
-  {
-    "prefectureCode": "39",
-    "prefectureName": "高知県",
-    "date": "2026-12-27",
-    "eventName": "冬休みゲームコーナー（オセロあり／どなたでも・無料・申込不要）",
-    "venueName": "香美市立図書館 本館かみーる つながるーむ",
-    "sourceUrl": "https://www.city.kami.lg.jp/soshiki/56/game.html",
-    "retrievedDate": "2026-12-24"
+    "prefectureCode": "36",
+    "prefectureName": "徳島県",
+    "date": "2027-02-07",
+    "eventName": "第37回 囲碁・将棋・オセロ大会（佐那河内ふれあいまつり／全年齢・初心者歓迎・当日9時受付／料金記載なし）",
+    "venueName": "佐那河内小中学校2階 多目的ホール",
+    "sourceUrl": "https://www.vill.sanagochi.lg.jp/docs/2026112000033/",
+    "retrievedDate": "2026-12-31"
   },
   {
     "prefectureCode": "39",
@@ -159,7 +159,7 @@
     "eventName": "冬休みゲームコーナー（オセロあり／どなたでも・無料・申込不要）",
     "venueName": "香美市立図書館 本館かみーる つながるーむ",
     "sourceUrl": "https://www.city.kami.lg.jp/soshiki/56/game.html",
-    "retrievedDate": "2026-12-24"
+    "retrievedDate": "2026-12-31"
   },
   {
     "prefectureCode": "39",
@@ -168,7 +168,7 @@
     "eventName": "冬休みゲームコーナー（オセロあり／どなたでも・無料・申込不要）",
     "venueName": "香美市立図書館 本館かみーる つながるーむ",
     "sourceUrl": "https://www.city.kami.lg.jp/soshiki/56/game.html",
-    "retrievedDate": "2026-12-24"
+    "retrievedDate": "2026-12-31"
   },
   {
     "prefectureCode": "43",
@@ -177,6 +177,6 @@
     "eventName": "ボードゲームであそぼう（オセロあり／どなたでも・申込不要）",
     "venueName": "八代市立図書館 せんちょう分館",
     "sourceUrl": "https://www.yatsushiro-lib.jp/topics/2026/3575/",
-    "retrievedDate": "2026-12-24"
+    "retrievedDate": "2026-12-31"
   }
 ]
